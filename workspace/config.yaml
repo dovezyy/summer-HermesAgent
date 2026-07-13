@@ -1,0 +1,14 @@
+# 默认模型：DeepSeek-V4-Flash（硅基流动 SiliconFlow 端点）
+# - key 从环境变量 SILICONFLOW_API_KEY 读取（不写入此文件，随源码走的只有结构）
+# - base_url 走硅基流动端点 api.siliconflow.cn/v1
+model:
+  provider: custom
+  default: deepseek-ai/DeepSeek-V4-Flash
+  base_url: https://api.siliconflow.cn/v1
+  api_key_env: sk-sgqmduipouogigvodjjniwaocdtfgtkipqdcodwvzlnxvajc
+  context_length: 131072
+platforms:
+  api_server:
+    port: 8642
+    enabled: true
+mcp_servers: {}
